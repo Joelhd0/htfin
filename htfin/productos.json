@@ -1,0 +1,128 @@
+[
+  {
+    "id": 1, "categoriaId": "casual", "marca": "Nike", "nombre": "Air Max 90", "modelo": "CT1685-001",
+    "precio": 99, "descuento": 10, "stock": 12, "tallas": [38,39,40,41,42,43,44],
+    "descripcion": "Icono atemporal con amortiguación Air visible.",
+    "imagen": "https://dummyimage.com/400x400/5DCAA5/085041&text=Air+Max+90",
+    "nuevo": true
+  },
+  {
+    "id": 2, "categoriaId": "casual", "marca": "Adidas", "nombre": "Stan Smith", "modelo": "FX5502",
+    "precio": 85, "descuento": 0, "stock": 8, "tallas": [37,38,39,40,41,42,43],
+    "descripcion": "El clásico blanco que nunca pasa de moda.",
+    "imagen": "https://dummyimage.com/400x400/9FE1CB/085041&text=Stan+Smith",
+    "nuevo": false
+  },
+  {
+    "id": 3, "categoriaId": "casual", "marca": "New Balance", "nombre": "574 Core", "modelo": "ML574EVG",
+    "precio": 79, "descuento": 15, "stock": 5, "tallas": [39,40,41,42,43,44],
+    "descripcion": "Comodidad legendaria con perfil retro.",
+    "imagen": "https://dummyimage.com/400x400/5DCAA5/04342C&text=NB+574",
+    "nuevo": false
+  },
+  {
+    "id": 4, "categoriaId": "casual", "marca": "Vans", "nombre": "Old Skool", "modelo": "VN0A38G1",
+    "precio": 70, "descuento": 0, "stock": 20, "tallas": [37,38,39,40,41,42,43,44],
+    "descripcion": "La caña lateral icónica del skate californiano.",
+    "imagen": "https://dummyimage.com/400x400/1D9E75/E1F5EE&text=Old+Skool",
+    "nuevo": false
+  },
+  {
+    "id": 5, "categoriaId": "casual", "marca": "Converse", "nombre": "Chuck 70", "modelo": "162050C",
+    "precio": 95, "descuento": 5, "stock": 14, "tallas": [38,39,40,41,42,43],
+    "descripcion": "Versión premium del All Star con lona gruesa.",
+    "imagen": "https://dummyimage.com/400x400/9FE1CB/04342C&text=Chuck+70",
+    "nuevo": true
+  },
+  {
+    "id": 6, "categoriaId": "casual", "marca": "Puma", "nombre": "Suede Classic", "modelo": "37491701",
+    "precio": 65, "descuento": 20, "stock": 3, "tallas": [40,41,42,43,44],
+    "descripcion": "Ante suave y suela dentada, un clásico de los 80.",
+    "imagen": "https://dummyimage.com/400x400/5DCAA5/085041&text=Suede+Classic",
+    "nuevo": false
+  },
+  {
+    "id": 7, "categoriaId": "basket", "marca": "Jordan", "nombre": "1 Retro High", "modelo": "555088-134",
+    "precio": 150, "descuento": 0, "stock": 6, "tallas": [40,41,42,43,44,45],
+    "descripcion": "El original de 1985 que lo cambió todo.",
+    "imagen": "https://dummyimage.com/400x400/85B7EB/042C53&text=Jordan+1",
+    "nuevo": false
+  },
+  {
+    "id": 8, "categoriaId": "basket", "marca": "Nike", "nombre": "LeBron XXI", "modelo": "FV2345-001",
+    "precio": 200, "descuento": 10, "stock": 4, "tallas": [41,42,43,44,45,46],
+    "descripcion": "Máxima amortiguación para el juego de LeBron.",
+    "imagen": "https://dummyimage.com/400x400/378ADD/042C53&text=LeBron+XXI",
+    "nuevo": true
+  },
+  {
+    "id": 9, "categoriaId": "basket", "marca": "Adidas", "nombre": "Harden Vol. 8", "modelo": "IE2698",
+    "precio": 130, "descuento": 0, "stock": 9, "tallas": [40,41,42,43,44],
+    "descripcion": "Tracción total y soporte lateral de élite.",
+    "imagen": "https://dummyimage.com/400x400/B5D4F4/042C53&text=Harden+8",
+    "nuevo": false
+  },
+  {
+    "id": 10, "categoriaId": "basket", "marca": "Under Armour", "nombre": "Curry 11", "modelo": "3026620-001",
+    "precio": 160, "descuento": 5, "stock": 7, "tallas": [40,41,42,43,44,45],
+    "descripcion": "Diseñada con Stephen Curry para el tirador moderno.",
+    "imagen": "https://dummyimage.com/400x400/85B7EB/042C53&text=Curry+11",
+    "nuevo": true
+  },
+  {
+    "id": 11, "categoriaId": "basket", "marca": "Puma", "nombre": "Clyde All-Pro", "modelo": "195509-02",
+    "precio": 110, "descuento": 15, "stock": 11, "tallas": [39,40,41,42,43,44],
+    "descripcion": "Bota ligera con placa de carbono para explosividad.",
+    "imagen": "https://dummyimage.com/400x400/378ADD/E6F1FB&text=Clyde+Pro",
+    "nuevo": false
+  },
+  {
+    "id": 12, "categoriaId": "basket", "marca": "New Balance", "nombre": "TWO WXY v4", "modelo": "BB2WYBL4",
+    "precio": 125, "descuento": 0, "stock": 5, "tallas": [40,41,42,43,44,45],
+    "descripcion": "Respuesta rápida y agarre multidireccional.",
+    "imagen": "https://dummyimage.com/400x400/B5D4F4/0C447C&text=TWO+WXY",
+    "nuevo": false
+  },
+  {
+    "id": 13, "categoriaId": "running", "marca": "Adidas", "nombre": "Ultraboost 23", "modelo": "GY9350",
+    "precio": 180, "descuento": 5, "stock": 8, "tallas": [38,39,40,41,42,43,44],
+    "descripcion": "Energía de retorno máxima con Boost en cada paso.",
+    "imagen": "https://dummyimage.com/400x400/F0997B/4A1B0C&text=Ultraboost",
+    "nuevo": false
+  },
+  {
+    "id": 14, "categoriaId": "running", "marca": "Nike", "nombre": "Pegasus 41", "modelo": "FD2722-001",
+    "precio": 130, "descuento": 0, "stock": 15, "tallas": [37,38,39,40,41,42,43,44],
+    "descripcion": "El running shoe más versátil de Nike, ahora más rápido.",
+    "imagen": "https://dummyimage.com/400x400/D85A30/FAECE7&text=Pegasus+41",
+    "nuevo": true
+  },
+  {
+    "id": 15, "categoriaId": "running", "marca": "HOKA", "nombre": "Clifton 9", "modelo": "1127895-BWHT",
+    "precio": 145, "descuento": 10, "stock": 6, "tallas": [38,39,40,41,42,43,44,45],
+    "descripcion": "Máxima amortiguación con un peso sorprendentemente bajo.",
+    "imagen": "https://dummyimage.com/400x400/F0997B/712B13&text=Clifton+9",
+    "nuevo": false
+  },
+  {
+    "id": 16, "categoriaId": "running", "marca": "Brooks", "nombre": "Ghost 16", "modelo": "110404-1D-072",
+    "precio": 135, "descuento": 0, "stock": 10, "tallas": [38,39,40,41,42,43,44],
+    "descripcion": "Transición fluida y amortiguación suave para rodadores.",
+    "imagen": "https://dummyimage.com/400x400/D85A30/4A1B0C&text=Ghost+16",
+    "nuevo": false
+  },
+  {
+    "id": 17, "categoriaId": "running", "marca": "Saucony", "nombre": "Kinvara 14", "modelo": "S20823-45",
+    "precio": 115, "descuento": 20, "stock": 4, "tallas": [39,40,41,42,43,44],
+    "descripcion": "Ligera y reactiva, ideal para ritmos rápidos.",
+    "imagen": "https://dummyimage.com/400x400/F0997B/4A1B0C&text=Kinvara+14",
+    "nuevo": true
+  },
+  {
+    "id": 18, "categoriaId": "running", "marca": "New Balance", "nombre": "Fresh Foam 1080v13", "modelo": "M1080S13",
+    "precio": 165, "descuento": 0, "stock": 7, "tallas": [40,41,42,43,44,45],
+    "descripcion": "Espuma Fresh Foam X para kilómetros largos sin fatiga.",
+    "imagen": "https://dummyimage.com/400x400/D85A30/FAECE7&text=1080v13",
+    "nuevo": false
+  }
+]
