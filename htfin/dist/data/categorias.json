@@ -1,0 +1,6 @@
+[
+  { "id": "casual", "nombre": "Casual", "descripcion": "Para el día a día con estilo", "color": "#1D9E75", "colorLight": "#E1F5EE", "colorDark": "#085041" },
+  { "id": "basket", "nombre": "Basket", "descripcion": "Rendimiento en la cancha", "color": "#378ADD", "colorLight": "#E6F1FB", "colorDark": "#0C447C" },
+  { "id": "running", "nombre": "Running", "descripcion": "Velocidad y amortiguación", "color": "#D85A30", "colorLight": "#FAECE7", "colorDark": "#712B13" },
+  { "id": "hiking", "nombre": "Hiking", "descripcion": "Próximamente en Mube", "color": "#888780", "colorLight": "#F1EFE8", "colorDark": "#444441" }
+]
